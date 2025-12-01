@@ -1,4 +1,4 @@
-# MyPocket Accounting: Affordable financial advice for all 
+# MyPocket Accounting: Affordable Financial Advice for All 
 
 ## Paul Inocencio Jr, Joshua Chen, Benjamin Chen, Abhinav Malla
 
