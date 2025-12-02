@@ -49,5 +49,70 @@
 </html>
 
 
+Section 0: Company Summary
+MyPocket Accounting is an AI-powered budgeting app, that’s been designed to make it
+easier for everyone to access the financial literacy, despite of their backgrounds or
+income. Users are able to input their income, expenses and personal goals, and the AI
+will create a personalized financial plan for them. The budget plan includes saving
+targets, recommendations on investment and strategies on spending. For instance, the
+users will be able to enter the item that they want to buy, and our AI would help them
+calculates ways of how to achieve that goal while the plans would follow the financial
+means of themselves. Computation occurs on could servers, that secures the data
+generated while process, and user preferences or spending histories will be stored in
+local end. The main stakeholders in this app are users, the development team and
+advertisers.
+Section 1: ONE Objective and Key Result (OKR) with Stakeholder
+Breakdown
+My primary focus area with our team is the user growth objective, that to help our app
+reach at least five thousand download. We are trying to expand our user base by ethical
+marketing and referral incentives. The key result is to maintain a 60% monthly active-
+user in the first year. Our target audience are middle-class people, whose age are
+between 18 and 40, and are interested in how to invest but are not able to get access to
+professional personal financial advisors. These users would focus on the technologies
+that are used, and are eagerly to simplify the complicated process by AI. In the
+meantime, the advertisers are crucial supporters, because they could ensure the free tier
+of our app. The company, have to balance the need for advertising revenue with users’
+trust, so that we could create a network to connect these two parts’ interest.
+Section 2: Metric with Experimentation
+To measure the success of the OKR, several metrics are established. The amount of
+downloads, referral-link activities and active users will all be tracked. We will run A/B
+testing on different models to determine which incentives are effectively enough to
+encourage the users to share our app while we protects their privacies. In addition, we
+will also do some experiments, that includes post-use surveys, which takes users’
+feedbacks on their experience, and whether they would recommend the app. This
+feedback will help refine the features update. Metrics such as the time for engagement,clicks rate on advertisement and re-engagement of inactive users will indicate how all
+our strategies perform. Collecting these data and analyzing them would ensure the
+decisions about expansion and remain our data transparency.
+Section 3: Ethical Impact(s)/Issue(s)
+However, the growth would also bring ethical challenges. While personalized
+advertisement appears more on user’s end, it might bring concerns about user privacy.
+Especially when user are aware of that their financial data has been gathered. In
+addition, when users share incentives, it might potentially pressure the users to expose
+their financial behaviors. Other than these, there is also a risk of conflicting interests
+between users who seek for financial helps for budgeting and advertisers who seek for
+spending. A relevant case here is the 2019 FTC v. Facebook Inc. case, that Facebook
+was fined for their advertising algorithms, but lacked of clearing consent mechanisms [1].
+Similarly, an AI-powered budgeting app that leverages users’ data for growth, must be
+aware of data boundaries. If we ignored these concerns, our company could face legal
+liability and loss of users’ trust, which are a contradiction of our original purpose.
+Section 4: Ethical Safeguards
+To avoid having these potential ethical problems, our company will implement
+transparent protocols to minimize data tracking. Before we collect data about
+advertisement or user’s behavioral data, a specific description of the target data we are
+trying to gather, why we need to collect and how it will be used afterwards, will be sent to
+the users’ ends so that data transparency would be ensured. Anonymization process will
+ensure that every data can’t be used to trace back to individuals. In the meantime, we
+will also follow the ACM code of Ethics, that has strict rules of users’ privacy, honest in
+data collection and minimize the harm [2]. To further reinforce accountability, we will
+have consultants that would analyze our strategies and check feedbacks on users to
+determine if we could have better policies to help use protect users’ right. By these
+steps, our company are able to achieve the OKR on growth, and gain user’s trust.
+Section 5: References
+[1] Federal Trade Commission v. Facebook, Inc., 2019. U.S. District Court for the District
+of Columbia.
+[2] Association for Computing Machinery. “ACM Code of Ethics and Professional
+Conduct,” 2018. Available at: https://www.acm.org/code-of-ethics
+
+
 
  
