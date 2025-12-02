@@ -1,33 +1,97 @@
-3. Ethics Policy
-3.A. Core Items
-Our ethics policy is designed to ensure that MyPocket Accounting operates responsibly, transparently, and inclusively while providing AI-powered financial guidance. The following core items define our ethical commitments:
+## 3. Ethics Policy
 
-1. Fairness and Justice in AI Recommendations We commit to expanding fairness beyond statistical accuracy. Our AI must consider broader issues of justice, ensuring that recommendations do not disproportionately disadvantage users based on race, gender, socioeconomic status, or other identity markers. For example, investment suggestions will be screened to avoid reinforcing systemic inequities, and budgeting advice will be tailored to diverse financial realities.
+### **3.A. Core Items**
 
-2. Transparency and Informed Consent Users must understand how their data is collected, processed, and applied. We will provide clear disclosures about data usage, including anonymization practices and limits on third-party sharing. Consent will be explicit, not implied, and users will have the ability to opt out of non-essential data collection.
+Our ethics policy ensures that MyPocket Accounting operates responsibly, transparently, and inclusively while providing AI-powered financial guidance. The following core items define our ethical commitments:
 
-3. Privacy and Data Security Financial data is among the most sensitive information a person can share. Our policy mandates encryption of all user data, strict access controls, and regular audits to prevent breaches. We will never sell identifiable user data to advertisers or partners.
+---
 
-4. Accountability and Liability AI-generated financial advice carries inherent risks. We will require disclaimers to clarify that investment outcomes cannot be guaranteed. At the same time, we will hold ourselves accountable by monitoring the accuracy of recommendations and adjusting models when harm is detected. Ethical responsibility means acknowledging mistakes and correcting them transparently.
+### **Fairness and Justice in AI Recommendations**
+We commit to going beyond basic statistical accuracy. Our AI must actively account for broader issues of justice and avoid recommendations that disproportionately disadvantage users based on race, gender, socioeconomic status, or other identity markers.  
+Investment suggestions will be screened to prevent reinforcing systemic inequities, and budgeting guidance will adapt to diverse financial realities.
 
-5. Labor and Human Oversight AI systems depend on human labor for design, training, and maintenance. We will recognize and fairly compensate the contributions of developers, data scientists, and reviewers. Human oversight will remain central to our operations, ensuring that automated systems do not operate unchecked.
+---
 
-6. Interdisciplinary Collaboration Financial literacy intersects with economics, psychology, sociology, and computer science. Our ethics policy commits us to interdisciplinary collaboration, drawing on expertise from multiple fields to refine our AI. This ensures that our system reflects not only technical efficiency but also human-centered values.
+### **Transparency and Informed Consent**
+Users must clearly understand how their data is collected, processed, and applied. We will provide straightforward disclosures about:  
+• What data we collect  
+• How it is anonymized  
+• When and why it may be shared  
 
-7. Equity in Access We aim to make financial literacy accessible regardless of income. Subscription pricing will remain affordable, and we will explore free tiers supported by ethical advertising. Reduced rates will be offered to students and low-income users, ensuring inclusivity.
+Consent will always be explicit, not implied. Users may opt out of any non-essential data collection.
 
-8. Coalition Building and External Review We will collaborate with civil society organizations, researchers, and advocacy groups to evaluate our practices. External audits will help us identify blind spots and strengthen trust.
+---
 
-3.B. Board
+### **Privacy and Data Security**
+Financial data is highly sensitive. Our policy requires:  
+• End-to-end encryption for all user data  
+• Strict internal access controls  
+• Regular third-party security audits  
 
-Timnit Gebru
+We will **never** sell identifiable user data to advertisers or partners.
 
-Timnit Gebru is a computer scientist and founder of the Distributed AI Research Institute (DAIR). She is widely recognized for her work on algorithmic bias, fairness, and the ethical implications of AI systems. Gebru previously co-led the Ethical AI team at Google, where she raised concerns about bias in large-scale AI models. We chose her for our board because her expertise directly aligns with our mission to ensure fairness and justice in financial AI. Her presence guarantees that MyPocket Accounting will remain vigilant against systemic bias and prioritize inclusivity in financial recommendations.
+---
 
-Bruce Schneier 
+### **Accountability and Liability**
+AI-generated financial advice carries inherent risks. Users will see clear disclaimers explaining that investment outcomes cannot be guaranteed.  
+At the same time, we take responsibility by:  
+• Monitoring the accuracy and fairness of recommendations  
+• Updating models when harm or inaccuracies are detected  
+• Disclosing mistakes and corrective actions transparently  
 
-Bruce Schneier is an internationally renowned security technologist and lecturer at Harvard Kennedy School. He has authored numerous books on cybersecurity, privacy, and trust in digital systems. Schneier’s expertise in safeguarding sensitive data makes him an ideal board member for a company handling financial information. We selected him because his deep knowledge of encryption, risk management, and privacy frameworks will help us design robust safeguards against breaches. His ethical stance on protecting user rights ensures that MyPocket Accounting will prioritize security as a cornerstone of its operations.
+Ethical responsibility means staying accountable to the people we serve.
 
-Joy Buolamwini 
+---
 
-Joy Buolamwini is a computer scientist and founder of the Algorithmic Justice League, an organization dedicated to combating bias in AI systems. Her groundbreaking research at MIT Media Lab exposed racial and gender disparities in facial recognition technologies. We chose Buolamwini for her proven ability to analyze race, gender, and power in AI systems—issues that are equally relevant in financial technology. Her advocacy for transparency and fairness ensures that our company will remain accountable to diverse communities and avoid perpetuating inequities in financial advice.
+### **Labor and Human Oversight**
+AI systems depend on human labor. We will:  
+• Fairly compensate developers, reviewers, and data scientists  
+• Maintain human oversight in all decision-critical workflows  
+• Prevent fully automated decisions that could harm users  
+
+Automation will enhance—not replace—ethical human judgment.
+
+---
+
+### **Interdisciplinary Collaboration**
+Financial literacy intersects with economics, psychology, sociology, and computer science.  
+We commit to interdisciplinary collaboration to ensure our AI reflects not only technical performance but also human-centered values.
+
+---
+
+### **Equity in Access**
+We aim to make financial tools accessible regardless of income.  
+• Subscription pricing will remain affordable  
+• Ethical advertising will support a free tier  
+• Reduced pricing will be offered to students and low-income users  
+
+Inclusivity is a core requirement, not an afterthought.
+
+---
+
+### **Coalition Building and External Review**
+We will collaborate with civil society organizations, researchers, and advocacy groups to evaluate our systems.  
+Regular external audits will help identify blind spots and strengthen public trust.
+
+---
+
+## **3.B. Board**
+
+### **Timnit Gebru**
+Timnit Gebru is the founder of the Distributed AI Research Institute (DAIR) and a leading expert on algorithmic bias, fairness, and the ethics of AI systems.  
+She co-led Google’s Ethical AI team and has been a major voice raising concerns about bias in large-scale AI models.  
+We chose her because her expertise directly aligns with our mission to ensure fairness and justice in financial AI. Her presence ensures that MyPocket Accounting actively mitigates systemic bias and promotes equity.
+
+---
+
+### **Bruce Schneier**
+Bruce Schneier is a world-renowned security technologist and a lecturer at Harvard Kennedy School. He has authored numerous books on cybersecurity, privacy, and digital trust.  
+His expertise in encryption, risk management, and privacy frameworks makes him an ideal advisor for a company handling sensitive financial data.  
+We selected Schneier because his ethical approach to data protection ensures that security remains a central pillar of our operations.
+
+---
+
+### **Joy Buolamwini**
+Joy Buolamwini is the founder of the Algorithmic Justice League and a leading researcher on bias in AI systems. Her influential work at MIT Media Lab exposed racial and gender disparities in algorithmic technologies.  
+We chose her because of her deep understanding of how race, gender, and power intersect in automated systems. Her advocacy for transparency and fairness ensures that our company remains accountable to diverse communities and avoids reproducing inequities in financial advice.
+
