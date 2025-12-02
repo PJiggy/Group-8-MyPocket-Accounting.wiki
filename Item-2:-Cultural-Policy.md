@@ -8,7 +8,7 @@
 ### One of our biggest fears is giving out faulty advice to our users. We want our users to know that like any person, we're still gaining experience and improving the skills of our AI agents. Gathering the information from hits and misses, the type of budgets that work, these results from all of our users will only strengthen our capabilities as financial advisors going into the future. Stick with us through any early growing pains and we believe that we can dramatically improve a lot of the lives' that put their faith in the MyPocket team. 
 
 ### C. Summary
-> 1. Financial Responsibility
+> 1. Financial Responsibility 
 > 2. Accessibility For All
 > 3. Community Driven
 > 4. One-step-ahead
