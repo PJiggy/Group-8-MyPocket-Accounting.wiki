@@ -113,4 +113,75 @@
 > • Regularly consult external experts to evaluate our data policies and user feedback.  
 >
 > These safeguards support responsible growth and strengthen user trust.
+# C. Strategy with Ethical Impacts AND Ethical Safeguards
+
+## OKR 3: Data Protection & User Trust (Abhinav)
+
+### **0: Company Summary**
+> MyPocket Accounting is an AI budgeting app that helps people manage money more effectively. Users enter their income, expenses, and goals, and the AI builds a personalized plan that balances spending, saving, and investing.  
+>
+> A user might say they want to take a family vacation every year or buy a PS5 for the holidays — and the AI will show them how to adjust their budget to reach those goals.  
+>
+> This app is built for people who want financial independence but cannot afford professional financial advisors. MyPocket Accounting makes budgeting guidance accessible and easy to understand, helping users build confidence and financial stability.
+
+---
+
+### **1: Objective and Key Result (OKR) with Stakeholder Breakdown**
+> **Objective:** Ensure every user’s information is fully secure.  
+> **Key Result:** Achieve zero data breaches in the first year while meeting all privacy and data-protection laws.  
+>
+> This objective matters because the app handles extremely personal financial information. A single breach could damage users’ finances and permanently destroy their trust.  
+>
+> • **Users** rely on the app to keep their information private.  
+> • **Developers** must build and test carefully — one mistake can expose personal data.  
+> • **Investors** depend on user trust for long-term growth.  
+> • **Regulators** monitor compliance with security and privacy standards.  
+>
+> Everyone involved in the company is connected to this objective — and everyone is at risk if it fails.
+
+---
+
+### **2: Metric with Experimentation**
+> The primary metric is simple: **zero data breaches**.  
+>
+> Additional metrics include:  
+> • Performance and strength of encryption methods  
+> • Access-control audit results  
+> • User trust scores from surveys  
+>
+> We will run scheduled **penetration tests**, ethical hacking assessments, and internal audits every few months.  
+>
+> Experiments will include:  
+> • Testing different encryption algorithms for speed and security  
+> • Reviewing internal permissions so employees cannot access unnecessary data  
+> • Updating security policies and surveying users to measure increases in trust  
+>
+> These experiments ensure the app not only protects its data but also earns user confidence through transparency and reliability.
+
+---
+
+### **3: Ethical Impacts and Issues**
+> The biggest ethical issue is **privacy**. MyPocket Accounting stores information people rarely share with anyone — income, debts, spending patterns, and personal goals.  
+>
+> Risks include:  
+> • Exposure of financial data in a leak  
+> • Sharing or selling user information to third parties without consent  
+> • Biased AI recommendations if the model is trained on incomplete or skewed data  
+>
+> Because the app deals with sensitive financial decisions, one major privacy failure could permanently destroy user trust. Ensuring transparency, fairness, and confidentiality is essential for the app to remain ethical and functional.
+
+---
+
+### **4: Ethical Safeguards**
+> To prevent these issues, MyPocket Accounting will incorporate security at every layer of the system:  
+>
+> • Encrypt all data at rest and in transit using modern encryption standards  
+> • Limit internal access — even employees cannot view personal user data  
+> • Require multi-factor authentication for account security  
+> • Conduct regular external security audits to detect vulnerabilities  
+> • Provide a **user transparency dashboard** showing what data is collected and why  
+> • Allow users to delete their data at any time  
+>
+> These safeguards help ensure that personal information is never exposed and that users feel safe trusting the app with their finances.
+
 
