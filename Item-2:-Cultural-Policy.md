@@ -1,0 +1,3 @@
+## **Item 2: Cultural Policy**
+***
+### **A.Core Values-** Want our company to be known as an innovative and fair alternative to financial advice for people who are unwilling or unable to heavily invest in this knowledge. Plenty of people don't have guidance when it comes to the complex world of money, so we hope to be seen as beacon for people trying to establish good habits as smart spenders and investors. We value accessibility, innovation, being ahead of the curve, and financial safety and development for our users. Ensuring that our algorithms help our users plan for the future and invest wisely is of the utmost importance to us. We want our users to trust us and our services. 
