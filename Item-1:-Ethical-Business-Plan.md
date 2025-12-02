@@ -47,40 +47,70 @@
 </div><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Customer Stakeholder:</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;The financial risk of the customer can be medium to high based on the amount they&rsquo;re investing into the app. For users that are mainly using it for planning their budgeting plan, the risk might be a lot lower since aside from the subscription there&rsquo;s no stakes. They&rsquo;re receiving assistance in managing their bills, saving, and other expenses based on their income for the price of subscription. Users who are invested into stocks or crypto will face significantly higher risk in addition to the subscription price through the use of this feature. The privacy risk is negligible, since a subscription doesn&rsquo;t really reveal anything about the user unless we sell their data to other companies. Partnering with hotels, airlines, or other companies with our plans doesn&rsquo;t really affect our users. A data leak would obviously be a huge risk if the budgets and investments of our users are leaked, but this objective is focused more on the pricing rather than data protection. Due to the nature of our company as a financial advising app, spending money to make money is a conflicting interest risk.&nbsp;</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Investors: For investors the financial risk of our revenue gaining methods is a huge risk. If our methods are not positively received by users or the application is a failure in general, investors will lose the money they&rsquo;ve invested into our startup. The privacy risk of the investors is medium, since we will get a glimpse into their recent success or failure based on the revenue reports of our company. There&rsquo;s no real conflicting risk of our revenue objectives, investors are solely concerned with the financial success of our app.</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Company: Similarly to the investors, the pricing of our application can have a huge financial impact on our company. Pricing of services has a huge effect on the odds of users giving our app a chance, especially since we&rsquo;re a startup that is just starting to establish itself. The commercial success of our app carries a relatively mild effect on our company&rsquo;s privacy. Depending on the prosperity of our company, it can affect the reputations of our employees. Our company faces a huge conflicting interest with this objective through the balance of keeping customers and investors happy. Users want fair prices and as a budding company, we&rsquo;re starting without a user-base. On the other hand our company needs to make money to fund keep its operations running smoothly and to satisfy our investors.&nbsp;</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">4: </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Ethical Safeguards</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;We need to make sure that we&rsquo;re ready for accusations of deceptive marketing by making users sign disclaimers before they sign up for our services to make sure that we are not held liable for these worst case scenarios where our AI based recommendations might fail. In many ways investing is similar to gambling, so we are sure to be met with cases when users might lose on their investments using our app. People who are involved in investing through our app, as discussed in the risk table, face a higher financial risk than a user who solely uses our app to budget, but they are more likely to be customers that subscribe for multiple months based on the accuracy of our AI agent. In terms of measuring the success rate, we can measure how many users refuse to use the app once confronted with the disclaimer.&nbsp;</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
-OKR 2: User Growth (Benjamin)
-0: Company Summary
-MyPocket Accounting is an AI-powered budgeting app designed to make financial literacy accessible to everyone, regardless of background or income. Users can input their income, expenses, and financial goals, and the AI generates a personalized financial plan.
-Plans include savings targets, investment recommendations, and spending strategies. For example, a user can enter an item they want to buy, and the AI will calculate how they can reach that goal within their own financial means.
-Computation occurs on cloud servers to secure data during processing, while user preferences and spending history are stored locally.
-The main stakeholders are users, the development team, and advertisers.
-1: Objective and Key Result
-My primary OKR focuses on user growth, with the objective of reaching at least 5,000 app downloads. We aim to expand our user base through ethical marketing and referral incentives.
-Our key result is to maintain a 60% monthly active user rate within the first year.
-The target audience includes middle-class individuals ages 18–40 who are interested in learning how to invest but do not have access to professional financial advisors. This group values technology that simplifies complex processes through AI.
-Advertisers are also essential stakeholders—supporting the free tier of our app—but the company must balance advertising revenue with maintaining user trust.
-2: Metrics & Experimentation
-To measure progress toward our growth objective, we will track:
-• Total downloads
-• Referral link activity
-• Monthly active user count
-We will run A/B testing on different referral and incentive models to identify which strategies effectively encourage user sharing while still protecting privacy.
-Additional experiments include:
-• Post-use surveys for user satisfaction
-• Measuring engagement time
-• Advertisement click-through rate
-• Re-engagement of inactive users
-Analyzing these metrics ensures our decisions about growth remain transparent and grounded in user needs.
-3: Ethical Impacts / Issues
-Growth introduces several ethical challenges.
-• Personalized advertising may cause privacy concerns, especially when users realize their financial data is being collected.
-• Referral incentives may unintentionally pressure users to expose spending habits.
-• Conflicts of interest arise when advertisers want more user spending while users want budgeting help.
-A relevant example is the 2019 FTC v. Facebook, Inc. case, where Facebook was fined for using advertising algorithms without clear user consent.
-Similarly, an AI budgeting app using user data for growth must set clear boundaries. Ignoring these concerns risks legal liability and loss of trust, contradicting the company’s purpose.
-4: Ethical Safeguards
-To prevent ethical issues, MyPocket Accounting will implement safeguards to ensure transparency and user protection:
-• Provide clear explanations of what data is collected, why it is needed, and how it will be used before tracking begins.
-• Apply data anonymization to ensure no dataset can be tied back to an individual user.
-• Follow the ACM Code of Ethics, prioritizing privacy, honesty, and harm reduction.
-• Consult external experts to review our data practices and ensure user rights are protected.
-These safeguards help us grow responsibly while earning and maintaining user trust.
+# C. Strategy with Ethical Impacts AND Ethical Safeguards
+
+## OKR 2: User Growth (Benjamin)
+
+### **0: Company Summary**
+> MyPocket Accounting is an AI-powered budgeting app designed to make financial literacy accessible to everyone, regardless of background or income. Users can input their income, expenses, and financial goals, and the AI generates a personalized financial plan.  
+>
+> Plans include savings targets, investment recommendations, and spending strategies. For example, a user can enter an item they want to buy, and the AI will calculate how they can reach that goal within their financial means.  
+>
+> Computation occurs on cloud servers to secure data during processing, while user preferences and spending history are stored locally.  
+>
+> The main stakeholders are users, the development team, and advertisers.
+
+---
+
+### **1: Objective and Key Result**
+> My primary OKR focuses on **user growth**, with the objective of reaching **at least 5,000 app downloads**. We aim to expand our user base through ethical marketing and referral incentives.  
+>
+> Our key result is to maintain a **60% monthly active user rate** within the first year.  
+>
+> The target audience includes middle-class individuals ages **18–40** who are interested in learning how to invest but do not have access to professional financial advisors. This group values technology that simplifies complex processes through AI.  
+>
+> Advertisers are also essential stakeholders—supporting the free tier of our app—but the company must balance advertising revenue with maintaining user trust.
+
+---
+
+### **2: Metrics & Experimentation**
+> To measure progress toward our growth objective, we will track:  
+> • Total downloads  
+> • Referral link activity  
+> • Monthly active user count  
+>
+> We will run **A/B testing** on different referral and incentive models to identify which strategies effectively encourage user sharing while still protecting privacy.  
+>
+> Additional experiments include:  
+> • Post-use surveys  
+> • Engagement time  
+> • Advertisement click-through rate  
+> • Re-engagement of inactive users  
+>
+> Analyzing these metrics helps ensure our growth decisions remain transparent and user-centered.
+
+---
+
+### **3: Ethical Impacts / Issues**
+> Growth introduces several ethical challenges.  
+>
+> • **Personalized advertising** may raise privacy concerns, especially when users realize their financial data is being collected.  
+> • **Referral incentives** may unintentionally pressure users to expose spending habits.  
+> • **Conflicts of interest** arise between advertisers who want users to spend more and users who want budgeting help.  
+>
+> A relevant example is the **2019 FTC v. Facebook Inc.** case, where Facebook was fined for using advertising algorithms without clear user consent.  
+>
+> An AI budgeting app using personal data for growth must adopt strict data boundaries. Ignoring these concerns risks legal liability and loss of trust.
+
+---
+
+### **4: Ethical Safeguards**
+> To prevent ethical issues, MyPocket Accounting will implement safeguards focused on transparency and user protection:  
+>
+> • Provide explicit explanations of **what data is collected, why it is collected, and how it will be used**.  
+> • Use **data anonymization** so no dataset can be traced back to individual users.  
+> • Follow the **ACM Code of Ethics**, emphasizing privacy, honesty, and minimizing harm.  
+> • Regularly consult external experts to evaluate our data policies and user feedback.  
+>
+> These safeguards support responsible growth and strengthen user trust.
+
