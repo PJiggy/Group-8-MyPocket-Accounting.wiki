@@ -1,6 +1,6 @@
 # MyPocket Accounting: Affordable Financial Advice for All 
 
-## Paul Inocencio Jr, Joshua Chen, Benjamin Chen, Abhinav Malla
+## Paul Inocencio Jr, Joshua Broyer, Benjamin Chen, Abhinav Malla
 
 ### Department of Computer Science, California State University, East Bay
 
